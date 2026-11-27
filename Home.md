@@ -8,10 +8,10 @@ Free, plain-language guidance for Pennsylvania consumers dealing with **surprise
 
 | Your situation | Go to |
 |---|---|
-| I received a surprise / out-of-network bill | [[Surprise Bill Playbook]] |
-| A bill is in collections, or I was sued | [[Medical Debt Defense Playbook]] |
-| I need charity care / financial assistance | [[Hospital Financial Assistance Guide]] |
-| My insurer denied a claim | [[Insurer Dispute Playbook]] |
+| I received a surprise / out-of-network bill | [[Surprise Bill Playbook|Surprise-Bill-Playbook]] |
+| A bill is in collections, or I was sued | [[Medical Debt Defense Playbook|Medical-Debt-Defense-Playbook]] |
+| I need charity care / financial assistance | [[Hospital Financial Assistance Guide|Hospital-Financial-Assistance-Guide]] |
+| My insurer denied a claim | [[Insurer Dispute Playbook|Insurer-Dispute-Playbook]] |
 
 ## What you'll find
 

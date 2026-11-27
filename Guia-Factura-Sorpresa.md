@@ -13,4 +13,4 @@
 
 ## Relacionadas
 
-[[Empiece aquí]] · [[Inicio]]
+[[Empiece aquí|Empiece-aqui]] · [[Inicio]]
