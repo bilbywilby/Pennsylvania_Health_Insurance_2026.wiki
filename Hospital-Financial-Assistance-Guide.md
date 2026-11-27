@@ -11,4 +11,4 @@
 
 ## Related
 
-[[Start Here]] · [[Template Library]] · [[Avoid These Mistakes]]
+[[Start Here|Start-Here]] · [[Template Library|Template-Library]] · [[Avoid These Mistakes|Avoid-These-Mistakes]]
