@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
+> [!] **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
 
 # Template: Debt Validation & Statutory Dispute Notice
 
@@ -89,19 +89,19 @@ SECTION 2: DOCUMENTARY VALIDATION REQUIRED
 
 Within thirty (30) days of receipt of this notice, provide sworn documentation establishing:
 
-✓ Copies of all executed "Financial Responsibility" or "Assignment of Benefits" agreements bearing my signature;
+[OK] Copies of all executed "Financial Responsibility" or "Assignment of Benefits" agreements bearing my signature;
 
-✓ The complete itemized billing record (not a lump-sum statement) showing procedure codes, charges, payer adjustments, and patient responsibility calculations;
+[OK] The complete itemized billing record (not a lump-sum statement) showing procedure codes, charges, payer adjustments, and patient responsibility calculations;
 
-✓ Your insurer's Explanation of Benefits (EOB) showing allowed amounts, payments made, and the in-network cost-sharing calculation for this service;
+[OK] Your insurer's Explanation of Benefits (EOB) showing allowed amounts, payments made, and the in-network cost-sharing calculation for this service;
 
-✓ Proof of your network status with [Insurer Name] as of [Date of Service];
+[OK] Proof of your network status with [Insurer Name] as of [Date of Service];
 
-✓ If asserting NSA non-applicability: A copy of the written notice and consent waiver I allegedly signed, dated at least 72 hours prior to service, containing the statutory elements required by 45 C.F.R. § 149.420;
+[OK] If asserting NSA non-applicability: A copy of the written notice and consent waiver I allegedly signed, dated at least 72 hours prior to service, containing the statutory elements required by 45 C.F.R. § 149.420;
 
-✓ If you claim to be a third-party collector: Proof of your licensing authority to collect medical debts in Pennsylvania and documentation of the assignment or sale of this debt from the original creditor;
+[OK] If you claim to be a third-party collector: Proof of your licensing authority to collect medical debts in Pennsylvania and documentation of the assignment or sale of this debt from the original creditor;
 
-✓ If you are a 501(c)(3) hospital: A copy of your Financial Assistance Policy (FAP) and confirmation that no Extraordinary Collection Action (ECA) was initiated before the 120-day window expired.
+[OK] If you are a 501(c)(3) hospital: A copy of your Financial Assistance Policy (FAP) and confirmation that no Extraordinary Collection Action (ECA) was initiated before the 120-day window expired.
 
 Failure to provide this validation within 30 days shall constitute acknowledgment that the debt is unverified, and you shall cease all collection activity immediately.
 
@@ -149,12 +149,12 @@ SECTION 5: PRESERVATION OF CLAIMS
 
 This letter reserves all rights and remedies available under federal and Pennsylvania law, including but not limited to:
 
-• No Surprises Act protections against balance billing (45 C.F.R. Part 149);
-• IRS § 501(r) Financial Assistance Policy requirements (if applicable);
-• FCEUA prohibitions on unfair/deceptive collection practices;
-• UTPCPL private right of action for actual and treble damages plus fees;
-• Common law defenses to debt enforcement based on lack of consideration, failure of condition precedent, and statute of limitations;
-• All post-judgment asset protection exemptions under 42 Pa.C.S. §§ 8123, 8127, and related provisions.
+* No Surprises Act protections against balance billing (45 C.F.R. Part 149);
+* IRS § 501(r) Financial Assistance Policy requirements (if applicable);
+* FCEUA prohibitions on unfair/deceptive collection practices;
+* UTPCPL private right of action for actual and treble damages plus fees;
+* Common law defenses to debt enforcement based on lack of consideration, failure of condition precedent, and statute of limitations;
+* All post-judgment asset protection exemptions under 42 Pa.C.S. §§ 8123, 8127, and related provisions.
 
 None of my rights are waived by this correspondence or by any subsequent engagement in settlement discussions.
 
@@ -165,10 +165,10 @@ SECTION 6: RESPONSE REQUIREMENTS
 Please respond in writing to the address above. Do not respond via telephone only -- telephone calls do not satisfy validation obligations under the FDCPA or FCEUA. Include contact information for the compliance officer assigned to this matter.
 
 I have attached the following supporting documents:
-☐ Copy of balance bill (highlighted)
-☐ Copy of Explanation of Benefits (EOB)
-☐ Copy of certified mail return receipt (when received)
-☐ Other: _______________________________
+[ ] Copy of balance bill (highlighted)
+[ ] Copy of Explanation of Benefits (EOB)
+[ ] Copy of certified mail return receipt (when received)
+[ ] Other: _______________________________
 
 Sincerely,
 
@@ -212,12 +212,12 @@ END OF FORMAL NOTICE
 
 | Citation | Status | Action Required |
 |---|---|---|
-| 42 Pa.C.S. § 5525(a)(8) | 🟡 Verified (pin cite OK) | Confirm subsection numbering |
-| 42 Pa.C.S. § 5533 | 🔴 **Contested** | User's research says it resets clock; earlier research said § 5533(b) is about minors. [VERIFY] exact scope before relying |
-| 73 P.S. § 2270.4 | 🟡 Needs pin cite | Pull exact subsection from PA statutes |
-| 73 P.S. § 201-9.2 | 🟡 Needs pin cite | Confirm treble damages provision |
-| CMS phone: 1-800-985-3059 | 🔴 Conflicting sources | Keep [VERIFY] flag until resolved at cms.gov |
-| PID phone: 1-877-881-6388 | ✅ Confirmed | Safe to publish |
+| 42 Pa.C.S. § 5525(a)(8) | [YELLOW] Verified (pin cite OK) | Confirm subsection numbering |
+| 42 Pa.C.S. § 5533 | [RED] **Contested** | User's research says it resets clock; earlier research said § 5533(b) is about minors. [VERIFY] exact scope before relying |
+| 73 P.S. § 2270.4 | [YELLOW] Needs pin cite | Pull exact subsection from PA statutes |
+| 73 P.S. § 201-9.2 | [YELLOW] Needs pin cite | Confirm treble damages provision |
+| CMS phone: 1-800-985-3059 | [RED] Conflicting sources | Keep [VERIFY] flag until resolved at cms.gov |
+| PID phone: 1-877-881-6388 | [OK] Confirmed | Safe to publish |
 
 ---
 
@@ -231,10 +231,10 @@ This formal notice elevates the dispute from a "request for information" to a **
 4. **Shifts burden** -- Forces provider/collector to prove legitimacy rather than patient disproving it
 
 Use this when:
-- ☑ The initial dispute was rejected
-- ☑ A collector has begun contacting you
-- ☑ You suspect the debt lacks proper documentation
-- ☑ The amount is significant (>$1,000) and you're prepared to escalate
+- [x] The initial dispute was rejected
+- [x] A collector has begun contacting you
+- [x] You suspect the debt lacks proper documentation
+- [x] The amount is significant (>$1,000) and you're prepared to escalate
 ```
 
 ## Sending rules

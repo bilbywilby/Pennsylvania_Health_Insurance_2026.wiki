@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
+> [!] **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
 # Hospital Financial Assistance Guide
 
 **Step 1 -- Determine hospital nonprofit status** -- § 501(r) obligations apply to 501(c)(3) hospitals.

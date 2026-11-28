@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal advice. Verify legal details before acting.
+> [!] **Disclaimer:** Educational information only -- not legal advice. Verify legal details before acting.
 
 # Billing Jargon in Plain English
 

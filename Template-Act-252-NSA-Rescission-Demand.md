@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
+> [!] **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
 
 # Template: Act 252 / NSA Rescission Demand
 

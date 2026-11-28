@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal advice. Verify citations against current law.
+> [!] **Disclaimer:** Educational information only -- not legal advice. Verify citations against current law.
 
 # PA Act 252 of 2023 -- Network Disclosure
 

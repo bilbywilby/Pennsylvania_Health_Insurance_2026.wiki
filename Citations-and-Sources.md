@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
+> [!] **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
 
 # Citations & Sources
 
@@ -35,10 +35,10 @@ Because this wiki is read outside specialist circles, we flag confidence levels 
 - 42 Pa.C.S. § 5525(a) -- 4-year limitation for contract actions, including most medical-debt suits.
 - Act 146 of 2012 external-review framework for fully insured plans (see the Pennsylvania Insurance Department for the operative review process).
 
-**⚠️ Flagged for verification -- do not cite these as settled law yet:**
+**[!] Flagged for verification -- do not cite these as settled law yet:**
 - "Act 252 of 2023" network-disclosure numbering -- the toolkit cites Act 252; confirm the final act number against the Pennsylvania Bulletin (the 2023 session's numbering may differ).
 - SB 1071 outpatient-coinsurance cap -- enactment status and final section numbers unconfirmed.
 - Pennie enrollment dates in this wiki reflect Pennie's 2027 open-enrollment announcement (Nov 1 / Dec 15, 2026, close Jan 15, 2027) -- recheck annually; dates shift each plan year.
 - Auto, workers' compensation, and Medical Assistance billing rules operate under their own regimes and are **out of scope** for these pages.
 
-Verification standard: cite the Pennsylvania Bulletin or the U.S. Code before repeating any provision marked ⚠️.
+Verification standard: cite the Pennsylvania Bulletin or the U.S. Code before repeating any provision marked [!].

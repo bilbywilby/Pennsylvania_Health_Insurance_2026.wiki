@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
+> [!] **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
 
 # Template: PID Complaint Narrative (Fully Insured)
 
@@ -86,9 +86,9 @@ STATUTORY GROUNDS FOR EXTERNAL REVIEW
 A. Federal No Surprises Act Violations (45 C.F.R. Part 149)
 The balance bill violates 45 C.F.R. Part 149 because:
 [Select applicable:]
-□ Emergency services were provided at out-of-network facility or by out-of-network provider -- balance billing is prohibited beyond in-network cost-sharing
-□ Non-emergency ancillary services (anesthesiology, radiology, pathology, etc.) were provided at an in-network facility -- balance billing is prohibited regardless of consent waiver
-□ Non-emergency service was provided without a valid 72-hour advance notice and consent waiver -- balance billing is void
+[ ] Emergency services were provided at out-of-network facility or by out-of-network provider -- balance billing is prohibited beyond in-network cost-sharing
+[ ] Non-emergency ancillary services (anesthesiology, radiology, pathology, etc.) were provided at an in-network facility -- balance billing is prohibited regardless of consent waiver
+[ ] Non-emergency service was provided without a valid 72-hour advance notice and consent waiver -- balance billing is void
 
 Under 45 C.F.R. § 149.510, payment disputes between the provider and health plan must be resolved through the Federal Independent Dispute Resolution (IDR) process. My statutory obligation is capped at in-network cost-sharing.
 

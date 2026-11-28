@@ -1,4 +1,4 @@
-**► English**
+** English**
 - [[Home]]
 - [[Start Here|Start-Here]]
 - [[PY2027 Marketplace & Billing Overview|PY2027-Marketplace-and-Billing-Overview]]
@@ -7,6 +7,12 @@
 - [[Hospital Financial Assistance Guide|Hospital-Financial-Assistance-Guide]]
 - [[Insurer Dispute Playbook|Insurer-Dispute-Playbook]]
 - [[Template Library|Template-Library]]
+  - [[Template: Act 252 / NSA Rescission Demand|Template-Act-252-NSA-Rescission-Demand]]
+  - [[Template: CMS Complaint (ERISA)|Template-CMS-Complaint-Narrative-Self-Funded-ERISA]]
+  - [[Template: Debt Validation Notice|Template-Debt-Validation-Statutory-Dispute-Notice]]
+  - [[Template: IRS 501(r) Assistance Request|Template-Financial-Assistance-IRS-501-r-Request]]
+  - [[Template: PID Complaint (Fully Insured)|Template-PID-Complaint-Narrative-Fully-Insured]]
+  - [[Template: Provider Hold Demand|Template-Provider-Escalation-Administrative-Hold-Demand]]
 - [[Avoid These Mistakes|Avoid-These-Mistakes]]
 - [[Citations & Sources|Citations-and-Sources]]
 - [[Statute: No Surprises Act|Statute-No-Surprises-Act]]
@@ -19,8 +25,10 @@
 - [[Billing Jargon in Plain English|Billing-Jargon-in-Plain-English]]
 - [[Before You Fill Out a Template|Before-You-Fill-Out-a-Template]]
 
-**► Español**
+** Español**
 - [[Inicio]]
+- [[Empiece Aquí (Guía Completa)|Start-Here-es]]
+- [[Inicio en Español|Home-es]]
 - [[Empiece aquí|Empiece-aqui]]
 - [[Resumen PY2027 Mercado y Facturación|PY2027-Resumen-Mercado-y-Facturacion]]
 - [[Guía: Factura Sorpresa|Guia-Factura-Sorpresa]]

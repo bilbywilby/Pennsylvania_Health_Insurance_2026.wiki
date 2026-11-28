@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
+> [!] **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
 # Insurer Dispute Playbook
 
 **Step 1 -- Get the denial in writing** with the specific policy provision cited.

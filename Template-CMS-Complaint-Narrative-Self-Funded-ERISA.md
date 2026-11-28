@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
+> [!] **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
 
 # Template: CMS Complaint Narrative (Self-Funded ERISA)
 
@@ -93,13 +93,13 @@ Under 45 C.F.R. Part 149 (implementation of the No Surprises Act), the following
 
 [SELECT AND DESCRIBE APPLICABLE VIOLATIONS:]
 
-□ EMERGENCY SERVICES: Services were emergency care provided at an out-of-network facility or by an out-of-network provider. Balance billing is prohibited under 45 C.F.R. §§ 149.210-149.220. Patient liability is limited to in-network cost-sharing calculated using the Qualifying Payment Amount (QPA).
+[ ] EMERGENCY SERVICES: Services were emergency care provided at an out-of-network facility or by an out-of-network provider. Balance billing is prohibited under 45 C.F.R. §§ 149.210-149.220. Patient liability is limited to in-network cost-sharing calculated using the Qualifying Payment Amount (QPA).
 
-□ ANCILLARY SERVICES AT IN-NETWORK FACILITY: Services were provided by an out-of-network ancillary specialist (anesthesiology, radiology, pathology, neonatology, or assistant surgeon) at an in-network facility. Balance billing is prohibited under 45 C.F.R. § 149.240. Consent waivers do not apply to these services.
+[ ] ANCILLARY SERVICES AT IN-NETWORK FACILITY: Services were provided by an out-of-network ancillary specialist (anesthesiology, radiology, pathology, neonatology, or assistant surgeon) at an in-network facility. Balance billing is prohibited under 45 C.F.R. § 149.240. Consent waivers do not apply to these services.
 
-□ NON-EMERGENCY SERVICE WITHOUT VALID CONSENT: Services were non-emergency services by an out-of-network provider at an in-network facility, and I did not receive a valid notice and consent form at least 72 hours before service (or at least 3 hours for same-day scheduling within a 3-day window). Any consent form I signed may be void due to insufficient advance notice, inadequate itemization of expected charges, or failure to state that signing is optional.
+[ ] NON-EMERGENCY SERVICE WITHOUT VALID CONSENT: Services were non-emergency services by an out-of-network provider at an in-network facility, and I did not receive a valid notice and consent form at least 72 hours before service (or at least 3 hours for same-day scheduling within a 3-day window). Any consent form I signed may be void due to insufficient advance notice, inadequate itemization of expected charges, or failure to state that signing is optional.
 
-□ AIR AMBULANCE: Air ambulance services were provided, which are protected under 45 C.F.R. § 149.230.
+[ ] AIR AMBULANCE: Air ambulance services were provided, which are protected under 45 C.F.R. § 149.230.
 
 ---
 

@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
+> [!] **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
 
 # Template: Provider Escalation & Administrative Hold Demand
 

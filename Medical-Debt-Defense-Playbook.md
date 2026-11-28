@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
+> [!] **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
 # Medical Debt Defense Playbook
 
 **Step 1 -- Demand debt validation** before admitting or paying anything (FDCPA § 1692g).

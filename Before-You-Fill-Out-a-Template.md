@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal advice. Verify legal details before acting.
+> [!] **Disclaimer:** Educational information only -- not legal advice. Verify legal details before acting.
 
 # Before You Fill Out a Template
 
@@ -23,12 +23,12 @@ Shown for the Debt Validation letter; the same fields recur across templates.
 
 Almost every right in these letters means nothing unless you can *prove the letter arrived*. Keep, stapled together in one place:
 
-- ✅ A photocopy of the signed, dated letter
-- ✅ The certified-mail receipt **and** the green return card (or the online delivery scan, printed)
-- ✅ Every EOB, bill, and denial notice received -- never discard originals
-- ✅ A simple log: date sent, to whom, tracking number, response received, next deadline
+- [OK] A photocopy of the signed, dated letter
+- [OK] The certified-mail receipt **and** the green return card (or the online delivery scan, printed)
+- [OK] Every EOB, bill, and denial notice received -- never discard originals
+- [OK] A simple log: date sent, to whom, tracking number, response received, next deadline
 
-## ❌ What Not to Do Yet
+## [X] What Not to Do Yet
 
 - **Don't pay "just to make it go away" while disputing.** A partial payment on an old medical debt can restart Pennsylvania's 4-year collection clock. See [[Statute: 42 § 5525(a) SOL|Statute-PA-5525a-Limitations]].
 - **Don't sign payment agreements, hardship plans, or waivers you haven't read in full.** Some hospital forms quietly include admission of liability or arbitration clauses.

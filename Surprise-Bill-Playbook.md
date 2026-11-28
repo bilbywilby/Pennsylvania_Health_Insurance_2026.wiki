@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
+> [!] **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
 # Surprise Bill Playbook
 
 **Step 1 -- Verify the billing code and network status** of every line item.

@@ -1,4 +1,4 @@
-> ⚠️ **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
+> [!] **Disclaimer:** Educational information only -- not legal, medical, or financial advice. Laws change; verify citations against current statutes before filing anything.
 
 # Pennsylvania Medical Bill Defense Wiki
 
@@ -21,4 +21,4 @@ Free, plain-language guidance for Pennsylvania consumers dealing with **surprise
 - **Avoid These Mistakes** -- the fastest ways to damage your own case
 - **Citations & Sources** -- every claim traced to a statute or regulator document
 
-👉 Español: [[Inicio]]
+-> Español: [[Inicio]]
