@@ -2,6 +2,7 @@
 - [[Home]]
 - [[Start Here|Start-Here]]
 - [[PY2027 Marketplace & Billing Overview|PY2027-Marketplace-and-Billing-Overview]]
+- [[Plain-English Action Guide|Plain-English-Action-Guide]]
 - [[Surprise Bill Playbook|Surprise-Bill-Playbook]]
 - [[Medical Debt Defense Playbook|Medical-Debt-Defense-Playbook]]
 - [[Hospital Financial Assistance Guide|Hospital-Financial-Assistance-Guide]]

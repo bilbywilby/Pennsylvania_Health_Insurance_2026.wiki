@@ -33,3 +33,11 @@ You don't need formulas -- look for these patterns:
 7. **Numbers that don't reconcile:** itemized total != the statement total, or statement != what the EOB says you owe.
 
 Found red flags? Start with the [[Surprise Bill Playbook|Surprise-Bill-Playbook]] or [[Medical Debt Defense Playbook|Medical-Debt-Defense-Playbook]] depending on who sent the bill.
+
+## What This Means in Real Life (Step-by-Step Example)
+
+Suppose a hospital bills you **$1,800** for an urgent clinic visit and lab work, and your insurer's Explanation of Benefits (**EOB**) says **"Patient Responsibility: $1,150"** because the lab was billed separately.
+
+1. **Do not pay immediately just because a bill looks official.** An EOB shows what the insurer processed, not always a final legally owed balance after coding or network checks.
+2. **Ask the billing office for an itemized statement** showing each service code (`CPT` or `HCPCS`), unit count, and billed dollar amount, and compare every line against your EOB.
+3. **Check whether the bill involves an emergency, an out-of-network specialist at an in-network hospital, or a hospital financial assistance program (`FAP`)** before agreeing to a payment plan or using a credit card (which can turn protected medical debt into standard credit card debt).

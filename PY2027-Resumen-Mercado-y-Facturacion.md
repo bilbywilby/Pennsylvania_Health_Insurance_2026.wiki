@@ -23,3 +23,11 @@
 
 - Consulte [[Citas-y-Fuentes]] para referencias legales y de agencias.
 - Consulte [[Biblioteca-de-Plantillas]] para plantillas de cartas de disputa y apelacion.
+
+## Ejemplo Practico Paso a Paso (En Terminos Sencillos)
+
+Imagine que usted compra su plan individual en **Pennie** para 2027, nota que la prima mensual cambio respecto al ano anterior y recibe una factura medica separada despues de una visita.
+
+1. **Revise primero su prima neta y fechas en Pennie:** Compare los planes disponibles en su condado antes de la fecha limite correspondiente para cobertura del **1 de enero de 2027** (o hasta el **15 de diciembre de 2026** para el 1 de enero, dentro de la inscripcion abierta del **1 de noviembre de 2026 al 15 de enero de 2027**).
+2. **No pague una factura medica alta sin comparar con su EOB:** Pida una factura detallada con codigos y comparela con el resumen de beneficios (`EOB`) de su aseguradora para confirmar que los pagos y deducibles esten bien aplicados.
+3. **Pida ayuda o presente una disputa por escrito:** Si no entiende un cargo, cree que aplica proteccion contra facturas sorpresa o necesita asistencia financiera del hospital, guarde copias de todo y pida revision por escrito.
