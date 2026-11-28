@@ -1,3 +1,7 @@
+### Master Pages
+- [[Home|Home]]
+- [[Table of Contents|Table-of-Contents]]
+
 ** English**
 - [[Home]]
 - [[Start Here|Start-Here]]
