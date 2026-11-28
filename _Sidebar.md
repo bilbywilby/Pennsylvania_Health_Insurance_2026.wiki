@@ -101,3 +101,12 @@
 
 ### Guías Adicionales
 - [[Guia Apelar Reclamos y Ayuda Financiera|Guia-Apelar-Reclamos-y-Ayuda-Financiera]]
+
+### Additional Guides
+- [[FDCPA and PA Medical Debt Collection Rights|FDCPA-and-PA-Medical-Debt-Collection-Rights]]
+- [[No Surprises Act and Good Faith Estimates in PA|No-Surprises-Act-and-Good-Faith-Estimates-in-PA]]
+- [[PA Act 146 External Review and Claim Appeals|PA-Act-146-External-Review-and-Claim-Appeals]]
+- [[Section 501r and PA Act 55 Hospital Charity Care|Section-501r-and-PA-Act-55-Hospital-Charity-Care]]
+
+### Guías Adicionales
+- [[Guia No Surprises Act 501r y Derechos Cobranza|Guia-No-Surprises-Act-501r-y-Derechos-Cobranza]]
