@@ -25,6 +25,7 @@
 - [[Statute: 42 § 5525(a) SOL|Statute-PA-5525a-Limitations]]
 - [[Billing Jargon in Plain English|Billing-Jargon-in-Plain-English]]
 - [[Before You Fill Out a Template|Before-You-Fill-Out-a-Template]]
+- [[Template Prep & Record Checklist|Template-Prep-and-Record-Checklist]]
 
 ** Español**
 - [[Inicio]]
