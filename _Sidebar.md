@@ -92,3 +92,12 @@
 - [[Guia Prepararse para Renovar en Pennie o Medicaid|Guia-Prepararse-para-Renovar-en-Pennie-o-Medicaid]]
 - [[Guia Si Paso una Fecha de Pennie o Renovacion|Guia-Si-Paso-una-Fecha-de-Pennie-o-Renovacion]]
 - [[Guia Varias Facturas por una Misma Visita|Guia-Varias-Facturas-por-una-Misma-Visita]]
+
+### Additional Guides
+- [[Comparing Hospital Financial Assistance and Payment Plans|Comparing-Hospital-Financial-Assistance-and-Payment-Plans]]
+- [[How to Appeal a Claim Denial or High Bill|How-to-Appeal-a-Claim-Denial-or-High-Bill]]
+- [[Preventive Care vs Diagnostic or Follow Up Charges|Preventive-Care-vs-Diagnostic-or-Follow-Up-Charges]]
+- [[Understanding Retroactive Medicaid and Coverage Start Dates|Understanding-Retroactive-Medicaid-and-Coverage-Start-Dates]]
+
+### Guías Adicionales
+- [[Guia Apelar Reclamos y Ayuda Financiera|Guia-Apelar-Reclamos-y-Ayuda-Financiera]]
