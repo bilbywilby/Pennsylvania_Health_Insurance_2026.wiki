@@ -13,3 +13,7 @@
 **Citation block:**
 - Act of Jul. 5, 2012, P.L. 965, No. 76 (Act 76 of 2012), amended by later acts -- toolkit cites this framework as "Act 146"; verify the current external-review act number via the Pennsylvania Insurance Department's website.
 _Spot-check notice: drafted from the toolkit's framework summaries -- verify against current statutory text before relying on specifics (amounts, deadlines, effective dates)._
+
+## In Plain English: How This Protects You
+
+When a health insurer denies coverage or medical necessity on an appealable claim, external review gives an independent reviewer a look outside the insurer's own internal decision. Save every denial notice, deadline date, and clinical/billing record in one folder.

@@ -31,6 +31,7 @@
 - [[Empiece Aquí (Guía Completa)|Start-Here-es]]
 - [[Inicio en Español|Home-es]]
 - [[Empiece aquí|Empiece-aqui]]
+- [[Guía de Acción Paso a Paso|Guia-Accion-Paso-a-Paso]]
 - [[Resumen PY2027 Mercado y Facturación|PY2027-Resumen-Mercado-y-Facturacion]]
 - [[Guía: Factura Sorpresa|Guia-Factura-Sorpresa]]
 - [[Guía: Defensa contra Deudas Médicas|Guia-Defensa-Deudas-Medicas]]

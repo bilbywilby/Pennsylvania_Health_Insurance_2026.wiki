@@ -13,3 +13,7 @@
 **Citation block:**
 - Referenced in toolkit materials as SB 1071 (2023-2024 session) -- verify final act number and effective date via the Pennsylvania Bulletin / IRRC before citing.
 _Spot-check notice: drafted from the toolkit's framework summaries -- verify against current statutory text before relying on specifics (amounts, deadlines, effective dates)._
+
+## In Plain English: How This Protects You
+
+Outpatient cost-sharing rules affect how much coinsurance you pay on covered outpatient services. Compare your itemized bill line by line against your EOB to confirm your percentage share matches your plan terms and allowed amounts.

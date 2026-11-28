@@ -15,3 +15,7 @@
 - Regulations: 26 CFR §§ 1.501(r)-1 through 1.501(r)-6
 - Notice 69-2 and IRS Schedule H (Form 990) are where hospitals self-report compliance
 _Spot-check notice: drafted from the toolkit's framework summaries -- verify against current statutory text before relying on specifics (amounts, deadlines, effective dates)._
+
+## In Plain English: How This Protects You
+
+Nonprofit hospitals must maintain written financial assistance policies and follow rules before taking aggressive collection actions. If you cannot afford a hospital bill, request the Financial Assistance Policy (`FAP`) application and ask for a written hold on collection activity while your application is reviewed.

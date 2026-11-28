@@ -17,3 +17,7 @@
 - FCEUA: 73 P.S. § 2270.1 et seq.
 - UTPCPL: 73 P.S. § 201-1 et seq. (treble-damages provision: § 201-9.2)
 _Spot-check notice: drafted from the toolkit's framework summaries -- verify against current statutory text before relying on specifics (amounts, deadlines, effective dates)._
+
+## In Plain English: How This Protects You
+
+Consumer protection rules prohibit unfair, deceptive, or misleading collection and marketplace practices. Save all collection letters, call notes, and billing statements so any false balance, wrong status, or deceptive threat is documented in writing.

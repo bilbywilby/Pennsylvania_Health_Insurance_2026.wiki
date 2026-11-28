@@ -14,3 +14,7 @@
 - Act of Nov. 3, 2023, P.L. 671, No. 52 (commonly cited as Act 52/Act 252 in toolkit materials -- verify the act number against the Pennsylvania Bulletin before citing externally)
 - Relevant PID guidance: network transparency and continuity-of-care provisions
 _Spot-check notice: drafted from the toolkit's framework summaries -- verify against current statutory text before relying on specifics (amounts, deadlines, effective dates)._
+
+## In Plain English: How This Protects You
+
+Network transparency and disclosure rules help you spot missing or unclear network information when a provider or plan bills you unexpectedly. Keep copies of your plan network lookup, EOB, and provider statements when questioning an unexpected charge.

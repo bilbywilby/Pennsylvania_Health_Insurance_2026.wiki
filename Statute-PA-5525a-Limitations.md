@@ -17,3 +17,7 @@
 - Statute: 42 Pa.C.S. § 5525(a) (contract-related actions: 4 years)
 - Case-law digest in repo: "PA Case Law on Statute of Limitations Restarts"
 _Spot-check notice: drafted from the toolkit's framework summaries -- verify against current statutory text before relying on specifics (amounts, deadlines, effective dates)._
+
+## In Plain English: How This Protects You
+
+Legal claims on many written contracts and certain accounts in Pennsylvania are subject to statutory time limits. Keep a clean record of service dates, first bills, letters, and any payment dates so you do not accidentally treat an old or disputed demand without checking timing first.

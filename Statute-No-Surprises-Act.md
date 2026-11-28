@@ -16,3 +16,7 @@
 - Core regulations: 45 CFR § 149
 - Federal dispute-resolution process: 45 CFR § 149.410 (open negotiation) and § 149.430 (independent dispute resolution)
 _Spot-check notice: drafted from the toolkit's framework summaries -- verify against current statutory text before relying on specifics (amounts, deadlines, effective dates)._
+
+## In Plain English: How This Protects You
+
+If you have a covered health plan and get emergency care or an out-of-network specialist bill at an in-network hospital, you generally should not be hit with a giant balance bill above your normal in-network cost share. Ask for an itemized bill and EOB, and dispute excess out-of-network charges in writing.
