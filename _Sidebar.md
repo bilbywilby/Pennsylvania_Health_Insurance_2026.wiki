@@ -77,3 +77,18 @@
 - [[Biblioteca de Plantillas|Biblioteca-de-Plantillas]]
 - [[Evite Estos Errores|Evite-Estos-Errores]]
 - [[Citas y Fuentes|Citas-y-Fuentes]]
+
+### Additional Guides
+- [[Checking Your Monthly Premium and Subsidy Details|Checking-Your-Monthly-Premium-and-Subsidy-Details]]
+- [[How to Prepare for a Medicaid or Pennie Renewal|How-to-Prepare-for-a-Medicaid-or-Pennie-Renewal]]
+- [[Repository and Gate Scripts Guide|Repository-and-Gate-Scripts-Guide]]
+- [[Understanding Facility Fees and Clinic Bills|Understanding-Facility-Fees-and-Clinic-Bills]]
+- [[Understanding In Network vs Out of Network Costs|Understanding-In-Network-vs-Out-of-Network-Costs]]
+- [[What to Do If You Get Multiple Bills for One Visit|What-to-Do-If-You-Get-Multiple-Bills-for-One-Visit]]
+- [[What to Do If You Miss a Pennie or Renewal Deadline|What-to-Do-If-You-Miss-a-Pennie-or-Renewal-Deadline]]
+
+### Guías Adicionales
+- [[Guia Cargos de Instalacion y Primas Mensuales|Guia-Cargos-de-Instalacion-y-Primas-Mensuales]]
+- [[Guia Prepararse para Renovar en Pennie o Medicaid|Guia-Prepararse-para-Renovar-en-Pennie-o-Medicaid]]
+- [[Guia Si Paso una Fecha de Pennie o Renovacion|Guia-Si-Paso-una-Fecha-de-Pennie-o-Renovacion]]
+- [[Guia Varias Facturas por una Misma Visita|Guia-Varias-Facturas-por-una-Misma-Visita]]
