@@ -1,36 +1,36 @@
-> ⚠️ **Disclaimer:** Educational template — not legal advice. Verify citations against current law and adapt to your facts before sending.
+> ⚠️ **Disclaimer:** Educational template -- not legal advice. Verify citations against current law and adapt to your facts before sending.
 
 # Template: Debt Validation & Statutory Dispute Notice
 
-## Before you send — fill every field
+## Before you send -- fill every field
 
 | Field (exact token) | What to enter | Pitfall to avoid |
 |---|---|---|
-| `Your Full Name` | — NEEDS MANUAL REVIEW — | — |
-| `Street Address` | — NEEDS MANUAL REVIEW — | — |
-| `City, PA ZIP Code` | — NEEDS MANUAL REVIEW — | — |
-| `Phone` | — NEEDS MANUAL REVIEW — | — |
-| `Email` | — NEEDS MANUAL REVIEW — | — |
+| `Your Full Name` | -- NEEDS MANUAL REVIEW -- | -- |
+| `Street Address` | -- NEEDS MANUAL REVIEW -- | -- |
+| `City, PA ZIP Code` | -- NEEDS MANUAL REVIEW -- | -- |
+| `Phone` | -- NEEDS MANUAL REVIEW -- | -- |
+| `Email` | -- NEEDS MANUAL REVIEW -- | -- |
 | `Date` | The calendar date you sign and physically mail the notice | Back- or post-dating relative to the postmark or certified receipt. |
-| `Insert Tracking Number` | USPS Certified Mail tracking/article number from your mailing receipt | Leaving this empty or copying the wrong receipt number — it's your proof of delivery. |
+| `Insert Tracking Number` | USPS Certified Mail tracking/article number from your mailing receipt | Leaving this empty or copying the wrong receipt number -- it's your proof of delivery. |
 | `Provider/Collector Name` | Exact legal name of the collector, collection law firm, or debt buyer from their demand letter | Sending to the hospital's main address when a third-party collector sent the bill. |
-| `City, State ZIP Code` | — NEEDS MANUAL REVIEW — | — |
+| `City, State ZIP Code` | -- NEEDS MANUAL REVIEW -- | -- |
 | `Account Number` | The collector's account/file/reference number printed on their notice (label the hospital ID separately if you also include it) | Leaving it blank, or conflating an internal hospital visit ID with the collector's file number. |
-| `Dates` | The date(s) you received the medical services being billed (copy from the bills or EOB) | Confusing service dates with the mailing date — the mailing date goes in `Date` only. |
-| `Amount` | — NEEDS MANUAL REVIEW — | — |
-| `Date of First Statement` | The date printed on the FIRST billing statement for this debt (copy it from your bills — it anchors the 4-year limitation clock under 42 Pa.C.S. § 5525(a)(8)) | Substituting the mailing date here would destroy the SOL-accrual anchor. |
+| `Dates` | The date(s) you received the medical services being billed (copy from the bills or EOB) | Confusing service dates with the mailing date -- the mailing date goes in `Date` only. |
+| `Amount` | -- NEEDS MANUAL REVIEW -- | -- |
+| `Date of First Statement` | The date printed on the FIRST billing statement for this debt (copy it from your bills -- it anchors the 4-year limitation clock under 42 Pa.C.S. § 5525(a)(8)) | Substituting the mailing date here would destroy the SOL-accrual anchor. |
 | `Insurer Name` | Name of the health insurer that adjudicated the claim, if coverage applied | Assuming the bill is final before checking whether an insurer processed or adjusted it on an EOB. |
 | `Date of Service` | The date of the medical service for the claim your insurer adjudicated (check the EOB) | Mixing up the date of service with the statement or mailing dates. |
-| `VERIFY AT cms.gov/nosurprises` | — NEEDS MANUAL REVIEW — | — |
-| `Underscore blank` | Leave blank if the letter body has no underscore blank — strike through anything that doesn't apply. | Filling a blank the letter's own instructions say to leave empty. |
-| `Printed Name` | — NEEDS MANUAL REVIEW — | — |
-| `Insurance Carrier Name, if applicable` | — NEEDS MANUAL REVIEW — | — |
+| `VERIFY AT cms.gov/nosurprises` | -- NEEDS MANUAL REVIEW -- | -- |
+| `Underscore blank` | Leave blank if the letter body has no underscore blank -- strike through anything that doesn't apply. | Filling a blank the letter's own instructions say to leave empty. |
+| `Printed Name` | -- NEEDS MANUAL REVIEW -- | -- |
+| `Insurance Carrier Name, if applicable` | -- NEEDS MANUAL REVIEW -- | -- |
 | `Third-Party Collector Name, if known` | Exact legal name of the collector, collection law firm, or debt buyer from their demand letter | Sending to the hospital's main address when a third-party collector sent the bill. |
-| `VERIFY` | — NEEDS MANUAL REVIEW — | — |
+| `VERIFY` | -- NEEDS MANUAL REVIEW -- | -- |
 
 ## The letter
 
-_(verbatim from the toolkit — copy everything in the block below)_
+_(verbatim from the toolkit -- copy everything in the block below)_
 
 ```
 [Your Full Name]
@@ -57,7 +57,7 @@ Re: FORMAL NOTICE OF STATUTORY DISPUTE & DEBT VALIDATION DEMAND
 
 Dear Billing Compliance Officer:
 
-I am writing to formally dispute the above-referenced medical bill and demand validation of this debt pursuant to applicable federal and Pennsylvania law. This is not a negotiation — it is a formal dispute that triggers specific legal obligations.
+I am writing to formally dispute the above-referenced medical bill and demand validation of this debt pursuant to applicable federal and Pennsylvania law. This is not a negotiation -- it is a formal dispute that triggers specific legal obligations.
 
 --------------------------------------------------------------------------------
 SECTION 1: DISPUTE DECLARATION & LEGAL STATUS
@@ -162,7 +162,7 @@ None of my rights are waived by this correspondence or by any subsequent engagem
 SECTION 6: RESPONSE REQUIREMENTS
 --------------------------------------------------------------------------------
 
-Please respond in writing to the address above. Do not respond via telephone only — telephone calls do not satisfy validation obligations under the FDCPA or FCEUA. Include contact information for the compliance officer assigned to this matter.
+Please respond in writing to the address above. Do not respond via telephone only -- telephone calls do not satisfy validation obligations under the FDCPA or FCEUA. Include contact information for the compliance officer assigned to this matter.
 
 I have attached the following supporting documents:
 ☐ Copy of balance bill (highlighted)
@@ -173,7 +173,7 @@ I have attached the following supporting documents:
 Sincerely,
 
 ______________________________     _______________
-[Signature — sign in ink]           [Date]
+[Signature -- sign in ink]           [Date]
 
 [Printed Name]
 
@@ -195,8 +195,8 @@ END OF FORMAL NOTICE
 | Section | Integration Point |
 |---|---|
 | **Template Library** | Add as **Template #8A** (Debt Validation + Statutory Dispute) alongside Template #8 (Basic Dispute Letter) |
-| **Consumer Guide** | Reference in **Part II: Days 7–30** as the "full validation letter" for consumers seeking maximum leverage |
-| **Tracker** | Link from **Current Phase = "Day 7–30 Dispute"** row to this template file |
+| **Consumer Guide** | Reference in **Part II: Days 7-30** as the "full validation letter" for consumers seeking maximum leverage |
+| **Tracker** | Link from **Current Phase = "Day 7-30 Dispute"** row to this template file |
 
 ### Key Differences from Basic Dispute Letter (Template #8)
 
@@ -225,10 +225,10 @@ END OF FORMAL NOTICE
 
 This formal notice elevates the dispute from a "request for information" to a **legally cognizable demand** that:
 
-1. **Creates paper trail** — Establishes a 30-day validation clock under FCEUA/FDCPA analogues
-2. **Preserves defenses** — Explicitly avoids acknowledgment of the debt
-3. **Signals seriousness** — Mentions regulator filings and treble-damage exposure
-4. **Shifts burden** — Forces provider/collector to prove legitimacy rather than patient disproving it
+1. **Creates paper trail** -- Establishes a 30-day validation clock under FCEUA/FDCPA analogues
+2. **Preserves defenses** -- Explicitly avoids acknowledgment of the debt
+3. **Signals seriousness** -- Mentions regulator filings and treble-damage exposure
+4. **Shifts burden** -- Forces provider/collector to prove legitimacy rather than patient disproving it
 
 Use this when:
 - ☑ The initial dispute was rejected
@@ -241,4 +241,4 @@ Use this when:
 
 1. Send with delivery confirmation; keep the receipt and a stamped copy.
 2. Deadline-tracking: mark the date sent + any response window stated in the letter.
-3. Related: [[Template Library|Template-Library]] · [[Avoid These Mistakes|Avoid-These-Mistakes]]
+3. Related: [[Template Library|Template-Library]] * [[Avoid These Mistakes|Avoid-These-Mistakes]]

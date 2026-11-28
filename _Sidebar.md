@@ -22,6 +22,7 @@
 **► Español**
 - [[Inicio]]
 - [[Empiece aquí|Empiece-aqui]]
+- [[Resumen PY2027 Mercado y Facturación|PY2027-Resumen-Mercado-y-Facturacion]]
 - [[Guía: Factura Sorpresa|Guia-Factura-Sorpresa]]
 - [[Guía: Defensa contra Deudas Médicas|Guia-Defensa-Deudas-Medicas]]
 - [[Guía: Asistencia Financiera Hospitalaria|Guia-Asistencia-Financiera-Hospitalaria]]
