@@ -39,6 +39,7 @@
 - [[Statute: FCEUA & UTPCPL|Statute-PA-FCEUA-UTPCPL]]
 - [[Statute: 42 § 5525(a) SOL|Statute-PA-5525a-Limitations]]
 - [[Billing Jargon in Plain English|Billing-Jargon-in-Plain-English]]
+- [[Plain-Language FAQ & Glossary|Plain-Language-FAQ-and-Glossary]]
 - [[Before You Fill Out a Template|Before-You-Fill-Out-a-Template]]
 - [[Template Prep & Record Checklist|Template-Prep-and-Record-Checklist]]
 
